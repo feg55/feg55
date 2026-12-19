@@ -2,22 +2,15 @@
 
 # Hi, I'm Andrei 👋
 
-### Frontend Developer · React · TypeScript
+### Full-Stack Developer · Frontend-focused
 
-I build modern web interfaces with a focus on **clean UI, maintainable architecture and user experience**.
+I build and ship software products, from frontend architecture and backend APIs to deployment and infrastructure.
 
-Frontend is my main area, but I also work with backend services, databases and deployment when a project requires it.
+**React · TypeScript · Python · FastAPI**
 
-[LinkedIn](https://www.linkedin.com/in/andrei-moskov) · [GitHub](https://github.com/feg55) · [Twitter](https://x.com/feg1885)
+[LinkedIn](https://www.linkedin.com/in/andrei-moskov) · [Twitter](https://x.com/feg1885)
 
 </div>
-
----
-
-## 👨‍💻 About
-
-Frontend-focused developer working primarily with **React and TypeScript**.  
-I enjoy building complete products - from interface architecture and state management to API integration and backend services.
 
 ---
 
@@ -27,9 +20,30 @@ I enjoy building complete products - from interface architecture and state manag
 <tr>
 <td width="50%" valign="top">
 
+### ⚡ [Zarp](https://zarp.dev/)
+
+Open-source Cloudflare WARP client for Windows, Android, macOS and Linux.
+
+**80+ GitHub stars · 5,000+ Android downloads**
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [BotPort](https://bot-port.com/)
+
+Visual node-based builder for creating Telegram bots and designing bot logic without writing code.
+
+`Full-Stack` `Web Application` `Visual Editor`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
 ### 🌌 [Astro Base](https://github.com/feg55/Astro-Base)
 
-Interactive Solar System experience combining a **3D scene and astrophotography platform**.
+Interactive 3D Solar System and astrophotography platform.
 
 `React` `TypeScript` `Three.js` `FastAPI` `PostgreSQL`
 
@@ -38,7 +52,7 @@ Interactive Solar System experience combining a **3D scene and astrophotography 
 
 ### 🔌 [MCP Composer](https://github.com/feg55/MCP_Composer)
 
-Visual tool for composing focused **MCP gateways** with tool discovery, validation and permission policies.
+Visual tool for composing MCP gateways with tool discovery, validation and permission policies.
 
 `React` `TypeScript` `FastAPI` `MCP` `Docker`
 
@@ -50,18 +64,18 @@ Visual tool for composing focused **MCP gateways** with tool discovery, validati
 
 ### ⌨️ [QSwapp](https://github.com/feg55/QSwapp)
 
-Privacy-friendly browser extension that fixes text typed using the wrong English or Russian keyboard layout.
+Privacy-friendly browser extension that corrects text typed using the wrong keyboard layout.
 
-`JavaScript` `Browser Extension` `i18n` `Privacy`
+`JavaScript` `Browser Extension` `i18n`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎬 [YT-DW](https://github.com/feg55/YT-DW)
 
-Desktop application for managing authorized media downloads, metadata and background processing.
+Desktop and Android application for authorized media downloads and metadata management.
 
-`Python` `PySide6` `Qt` `yt-dlp` `FFmpeg`
+`Python` `PySide6` `Kotlin` `FFmpeg`
 
 </td>
 </tr>
@@ -71,18 +85,24 @@ Desktop application for managing authorized media downloads, metadata and backgr
 
 ## 🧩 Tech Stack
 
+**Frontend:** React, TypeScript, JavaScript, Zustand, Three.js, React Three Fiber, SCSS
+
+**Backend:** Python, FastAPI, Django, PostgreSQL, SQLite
+
+**Infrastructure:** Docker, Linux, Git, GitHub Actions, GitLab, CI/CD
+
+**Design:** Figma
+
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,vite,python,fastapi,postgres,docker&perline=8" alt="Tech Stack" />
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,vite,threejs,python,fastapi,django,postgres,docker,linux,figma&perline=6" alt="Tech Stack" />
+
 </div>
 
 ---
 
 <div align="center">
 
-### Let's connect
-
 [LinkedIn](https://www.linkedin.com/in/andrei-moskov) · [Twitter](https://x.com/feg1885)
-
-<sub>Building useful products one component at a time.</sub>
 
 </div>
