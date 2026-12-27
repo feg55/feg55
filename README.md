@@ -8,7 +8,7 @@ I build and ship software products, from frontend architecture and backend APIs 
 
 **React · TypeScript · Python · FastAPI**
 
-[LinkedIn](https://www.linkedin.com/in/andrei-moskov) · [Twitter](https://x.com/feg1885)
+[LinkedIn](https://www.linkedin.com/in/andrei-moskov) · [Twitter](https://x.com/feg1885) · [Telegram](https://t.me/SrAndDrew) · [WhatsApp](https://wa.me/995501174256)
 
 </div>
 
@@ -103,6 +103,6 @@ Desktop and Android application for authorized media downloads and metadata mana
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/andrei-moskov) · [Twitter](https://x.com/feg1885)
+[LinkedIn](https://www.linkedin.com/in/andrei-moskov) · [Twitter](https://x.com/feg1885) · [Telegram](https://t.me/SrAndDrew) · [WhatsApp](https://wa.me/995501174256)
 
 </div>
