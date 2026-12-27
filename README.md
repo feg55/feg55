@@ -24,7 +24,7 @@ I build and ship software products, from frontend architecture and backend APIs 
 
 Open-source Cloudflare WARP client for Windows, Android, macOS and Linux.
 
-**80+ GitHub stars · 5,000+ Android downloads**
+**90+ GitHub stars · 5,000+ Android downloads**
 
 </td>
 <td width="50%" valign="top">
